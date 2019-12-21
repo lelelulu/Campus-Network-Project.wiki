@@ -62,6 +62,7 @@ Cisco Packet Tracer 是由Cisco公司发布的一个辅助学习工具，为学�
       (vtp version 2)
 
 （2）配置所有干道(trunk)
+
 对于三层：
 
        switchport trunk encapsulation dotlq
@@ -84,8 +85,7 @@ Cisco Packet Tracer 是由Cisco公司发布的一个辅助学习工具，为学�
         switchport mode access
         switchport access vlan 1
 
-（6）热备份网关技术：在两个核心的三层交换机上配置属于行政楼和dmz区域的冗余网络，即vlan6,7,8;  vlan6,8的备用网关是右侧的三层交换机
-vlan7的备用网关是左侧的三层交换机,配置步骤如下：
+（6）热备份网关技术：在两个核心的三层交换机上配置属于行政楼和dmz区域的冗余网络，即vlan6,7,8;  vlan6,8的备用网关是右侧的三层交换机; vlan7的备用网关是左侧的三层交换机,配置步骤如下：
        
      int vlan 8
      ip add 10.4.1.252 255.255.255.0
