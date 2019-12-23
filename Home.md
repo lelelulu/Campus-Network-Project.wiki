@@ -1,5 +1,8 @@
 Welcome to the Campus-Network-Project wiki!
 
+## 项目时间
+2017年6月28 -- 2017年7月15日, 本科大三网络实习项目
+
 # 1.引言
 ## 1.1.项目介绍
 根据大学校园实际情况,使用Cisco packet tracer以及网络知识设计一个满足教职工及学生使用的校园模拟网络.
